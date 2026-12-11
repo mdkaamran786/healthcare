@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Layer VitalLens surfaces as frosted glass above the 240-frame scroll animation */
+.vitallens-overlay .bg-\[\#091117\] {
+  background-color: rgba(9, 17, 23, 0.72);
+  backdrop-filter: blur(12px);
+}
+
+.vitallens-overlay .bg-\[\#091117\]\/90 {
+  background-color: rgba(9, 17, 23, 0.68);
+}
+
+.vitallens-overlay .bg-\[\#0D161D\],
+.vitallens-overlay .bg-\[\#0D171F\] {
+  background-color: rgba(13, 22, 29, 0.68);
+  backdrop-filter: blur(10px);
+}
+
+.vitallens-overlay .bg-\[\#0A1218\] {
+  background-color: rgba(10, 18, 24, 0.68);
+  backdrop-filter: blur(8px);
+}
+
+.vitallens-overlay .bg-\[\#0B141B\]\/90 {
+  background-color: rgba(11, 20, 27, 0.68);
+  backdrop-filter: blur(10px);
+}
+
+.vitallens-overlay .bg-\[\#0F1B24\],
+.vitallens-overlay .bg-\[\#0D1820\],
+.vitallens-overlay .bg-\[\#081016\],
+.vitallens-overlay .bg-\[\#101A22\],
+.vitallens-overlay .bg-\[\#121F29\] {
+  background-color: rgba(15, 27, 36, 0.72);
+}

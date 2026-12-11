@@ -1,0 +1,6 @@
+{
+  "name": "VitalLens – Healthcare Risk Intelligence",
+  "description": "Data-driven preventive healthcare analytics and risk-pattern intelligence platform built for the VERTECHX 13.0 Datathon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
